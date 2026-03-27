@@ -15,7 +15,7 @@ requires-python = ">=3.8"
 
 dependencies = [
     # egl probe: canonical repo
-    "hf-egl-probe>=1.0.1",
+    # "hf-egl-probe>=1.0.1",  # REMOVED: Linux-only EGL dependency
     # core runtime / reproducible pins
     "hydra-core>=1.2,<1.4",
     "robomimic==0.2.0",
